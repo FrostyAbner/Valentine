@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memories ♥</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cormorant+Garamond:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-button">← Back to Home</a>
+
+        <header>
+            <h1>Our Memories</h1>
+            <p class="subtitle">Captured Moments of Love</p>
+        </header>
+
+        <div class="photo-grid" id="photoGrid">
+            <!-- Photo Card 1 -->
+            <div class="photo-card">
+                <div class="photo-wrapper">
+                    <img src="pictures/Our_First_Date.jpg" alt="Our First Date" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="photo-caption">
+                    <h3>Our First Date</h3>
+                    <p>The moment I knew you were the one</p>
+                </div>
+            </div>
+
+            <!-- Photo Card 2 -->
+            <div class="photo-card">
+                <div class="photo-wrapper">
+                    <img src="pictures/Together_Forever.jpg" alt="Together Forever" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="photo-caption">
+                    <h3>Together Forever</h3>
+                    <p>Every adventure is better with you</p>
+                </div>
+            </div>
+
+            <!-- Photo Card 3 -->
+            <div class="photo-card">
+                <div class="photo-wrapper">
+                    <img src="pictures/Special_Moments.jpg" alt="Special Moments" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="photo-caption">
+                    <h3>Special Moments</h3>
+                    <p>You make every day extraordinary</p>
+                </div>
+            </div>
+
+            <!-- Photo Card 4 -->
+            <div class="photo-card">
+                <div class="photo-wrapper">
+                    <img src="pictures/Celebrating_Us.jpg" alt="Celebrating Us" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="photo-caption">
+                    <h3>Celebrating Us</h3>
+                    <p>Creating beautiful memories together</p>
+                </div>
+            </div>
+
+            <!-- Photo Card 5 -->
+            <div class="photo-card">
+                <div class="photo-wrapper">
+                    <img src="pictures/Magical_Times.jpg" alt="Magical Times" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="photo-caption">
+                    <h3>Magical Times</h3>
+                    <p>You bring magic to my life</p>
+                </div>
+            </div>
+
+            <!-- Photo Card 6 -->
+            <div class="photo-card">
+                <div class="photo-wrapper">
+                    <img src="pictures/Forever_Love.jpg" alt="Forever Love" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="photo-caption">
+                    <h3>Forever Love</h3>
+                    <p>My heart belongs to you</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="upload-section">
+            <h2>Add Your Own Photos</h2>
+            <p>Upload your favorite memories to personalize this gallery</p>
+            
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-icon">📸</div>
+                <div class="upload-text">Click or drag photos here</div>
+                <div class="upload-subtext">Support for JPG, PNG, and GIF</div>
+            </div>
+            <input type="file" id="fileInput" accept="image/*" multiple>
+        </div>
+
+        <div class="footer-message">
+            <div class="heart-divider">♥ ♥ ♥</div>
+            <p>Every picture tells our love story</p>
+            <div class="heart-divider">♥ ♥ ♥</div>
+        </div>
+    </div>
+
+    <!-- Modal for full-size images -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">×</button>
+            <img src="" alt="Full size" class="modal-image" id="modalImage">
+        </div>
+    </div>
+    <script src="functions.js"></script>
+</body>
+</html>
